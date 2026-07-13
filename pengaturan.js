@@ -8,5 +8,6 @@ const CONFIG_APP = {
     namaVendor: "Gaya Senja Graduation",
 
     // 2. Google Drive API Key (Penting agar galeri bisa memuat foto)
-    googleApiKey: "AIzaSyDopd2FkQE_72FrSx-vZO1IgeHLltJyZLg"
+    googleApiKey: "AIzaSyDopd2FkQE_72FrSx-vZO1IgeHLltJyZLg",
+    whatssappAdmin : "628116602291"//<-- TAMBAHKAN BARIS INI (Ganti dengan nomor WA admin)
 };
