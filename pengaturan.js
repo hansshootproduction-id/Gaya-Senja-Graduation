@@ -5,7 +5,7 @@
 
 const CONFIG_APP = {
     // 1. Nama Studio Foto Anda (Akan tampil di header dan portal klien)
-    namaVendor: "Gaya Senja Graduation",
+    namaVendor: "Gaya Senja Capture",
 
     // 2. Google Drive API Key (Penting agar galeri bisa memuat foto)
     googleApiKey: "AIzaSyDopd2FkQE_72FrSx-vZO1IgeHLltJyZLg",
